@@ -36,7 +36,7 @@ jobs:
       - name: Build production frontend
         working-directory: frontend
         env:
-          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL || 'http://localhost:8000/api' }}
+          VITE_API_BASE_URL: https://student-connect-api-zfbf.onrender.com/api
         run: npm run build
 
       - name: Configure GitHub Pages
