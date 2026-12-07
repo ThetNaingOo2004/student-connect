@@ -1,0 +1,49 @@
+:root {
+  /* Primary Editorial Palette: Burgundy, Forest Green & Warm Cream */
+  --color-burgundy: #6C151E;
+  --color-burgundy-soft: #8B333B;
+  --color-burgundy-dark: #500E15;
+  --color-forest: #0F3D3A;
+  --color-forest-soft: #18534F;
+  --color-green-muted: #54736B;
+  --color-cream: #F5DABF;
+  --color-cream-muted: #EAD2BA;
+  --color-warm-white: #FFF9F1;
+  --color-ink: #171716;
+
+  /* Supporting Neutrals & States */
+  --color-muted: #5C554E;
+  --color-border: #DFC7AE;
+  --color-border-strong: #C9AF95;
+  --color-danger: #9E1C26;
+  --color-danger-soft: #F9E5E7;
+  --color-success: #0F3D3A;
+  --color-success-soft: #E1EFEA;
+  --color-warning: #8C4A12;
+  --color-warning-soft: #FBF0E1;
+
+  /* Backward-compatible aliases */
+  --color-coral: var(--color-burgundy);
+  --color-coral-hover: var(--color-burgundy-soft);
+  --color-indigo: var(--color-forest);
+  --color-lime: var(--color-forest);
+  --color-white: var(--color-warm-white);
+  --color-surface: var(--color-warm-white);
+
+  /* Editorial Typography */
+  --font-display: 'DM Serif Display', Georgia, serif;
+  --font-heading: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+
+  /* Radii & Elevation */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 4px 20px rgba(23, 23, 22, 0.06);
+  --shadow-card-hover: 0 14px 32px rgba(23, 23, 22, 0.12);
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-smooth: 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
